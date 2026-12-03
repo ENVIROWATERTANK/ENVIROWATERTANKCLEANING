@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply font-body text-navy bg-white antialiased}
+h1,h2,h3{@apply font-display}
+:focus-visible{outline:3px solid #1F9D63;outline-offset:2px}
+@keyframes fill{from{transform:translateY(70%)}to{transform:translateY(8%)}}
+.water{animation:fill 2.4s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.water{animation:none;transform:translateY(8%)}}
