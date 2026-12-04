@@ -12,15 +12,15 @@ export const SITE = {
 };
 export const waLink = (text: string) => `${SITE.wa}?text=${encodeURIComponent(text)}`;
 export const SERVICES = [
-  { id: "underground", image: "/underground.webp", icon: ArrowDownToLine, title: "Underground Water Tank Cleaning", seo: "Underground Water Tank Cleaning Karachi",
+  { id: "underground", image: "/underground.webp", imageAlt: "Technician pressure washing the ceiling and tiled walls of an underground water tank while a colleague watches from the access hatch", icon: ArrowDownToLine, title: "Underground Water Tank Cleaning", seo: "Underground Water Tank Cleaning Karachi",
     text: "Sludge, silt and sediment settle fast in underground tanks. We drain, remove deposits, scrub walls and floor, rinse and disinfect, following confined-space safety practice." },
-  { id: "overhead", icon: ArrowUpFromLine, title: "Overhead Water Tank Cleaning", seo: "Overhead Water Tank Cleaning Karachi",
+  { id: "overhead", image: "/overhead.webp", imageAlt: "Technician pressure washing a blue overhead water tank on a Karachi rooftop", icon: ArrowUpFromLine, title: "Overhead Water Tank Cleaning", seo: "Overhead Water Tank Cleaning Karachi",
     text: "Rooftop tanks collect dust, algae and debris. We clean the interior, check lids and fittings, and disinfect so the water you store stays fresh." },
-  { id: "residential", icon: Home, title: "Residential Water Tank Cleaning", seo: "Residential Water Tank Cleaning Karachi",
+  { id: "residential", image: "/residential.webp", imageAlt: "Technicians cleaning a residential underground water tank in a house courtyard with a brush and pressure washer", icon: Home, title: "Residential Water Tank Cleaning", seo: "Residential Water Tank Cleaning Karachi",
     text: "For houses, apartments and societies. Careful, tidy work that keeps your family's water storage hygienic." },
   { id: "commercial", icon: Building2, title: "Commercial Water Tank Cleaning", seo: "Commercial Water Tank Cleaning Karachi",
     text: "Offices, plazas, schools, hospitals and restaurants. We plan around your operating hours to limit disruption." },
-  { id: "industrial", icon: Factory, title: "Industrial Water Tank Cleaning", seo: "Industrial Water Tank Cleaning Karachi",
+  { id: "industrial", image: "/industrial.webp", imageAlt: "Two workers scrubbing the floor of a large underground concrete water reservoir with a colleague at the access opening", icon: Factory, title: "Industrial Water Tank Cleaning", seo: "Industrial Water Tank Cleaning Karachi",
     text: "Large-capacity tanks for factories and warehouses, cleaned with suitable equipment and a clear safety routine." },
   { id: "construction", icon: HardHat, title: "After Construction Water Tank Cleaning", seo: "After Construction Water Tank Cleaning Karachi",
     text: "Cement dust, debris and residue are removed from new or renovated tanks before they go into use." },

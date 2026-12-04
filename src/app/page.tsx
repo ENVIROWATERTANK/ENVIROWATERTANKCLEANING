@@ -27,7 +27,7 @@ export default function Home() {
       <h2 className="text-3xl font-bold md:text-4xl">Our water tank cleaning services</h2>
       <p className="mt-3 max-w-2xl text-navy/70">Every job uses suitable cleaning equipment and, where applicable, chlorine-based disinfection under proper safety procedures.</p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{SERVICES.map(s => (
-        <article key={s.id} id={s.id} className="rounded-2xl bg-white p-6 shadow-sm">{s.image && <figure className="-mx-2 mb-4"><Image src={s.image} alt={`${s.title} in Karachi: technician scrubbing a tank floor`} width={900} height={610} sizes="(min-width:1024px) 280px, 90vw" className="rounded-xl" /><figcaption className="mt-1 text-xs text-navy/50">Illustrative image</figcaption></figure>}<div className="grid h-12 w-12 place-items-center rounded-xl bg-mint text-leaf"><s.icon aria-hidden /></div>
+        <article key={s.id} id={s.id} className="rounded-2xl bg-white p-6 shadow-sm">{s.image && <figure className="-mx-2 mb-4"><Image src={s.image} alt={s.imageAlt ?? s.title} width={1536} height={1024} sizes="(min-width:1024px) 280px, 90vw" className="aspect-[3/2] w-full rounded-xl object-cover" /><figcaption className="mt-1 text-xs text-navy/50">Illustrative image</figcaption></figure>}<div className="grid h-12 w-12 place-items-center rounded-xl bg-mint text-leaf"><s.icon aria-hidden /></div>
           <h3 className="mt-4 text-xl font-bold">{s.title}</h3><p className="mt-2 text-sm text-navy/75">{s.text}</p>
           <a href={waLink(`Hello Enviro, I need ${s.title}.`)} className="mt-4 inline-block text-sm font-bold text-leaf hover:underline">Book on WhatsApp</a></article>))}</div></div></section>
 
@@ -40,7 +40,8 @@ export default function Home() {
     <section id="process" className="bg-deep px-4 py-20 text-white"><div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold md:text-4xl">Our work process</h2>
       <ol className="mt-10 grid gap-5 md:grid-cols-5">{PROCESS.map(([t, d], i) => (
-        <li key={t} className="rounded-2xl border border-white/15 p-5"><span className="grid h-9 w-9 place-items-center rounded-full bg-leaf font-bold">{i + 1}</span><h3 className="mt-3 text-lg font-bold">{t}</h3><p className="mt-1 text-sm text-white/75">{d}</p></li>))}</ol></div></section>
+        <li key={t} className="rounded-2xl border border-white/15 p-5"><span className="grid h-9 w-9 place-items-center rounded-full bg-leaf font-bold">{i + 1}</span><h3 className="mt-3 text-lg font-bold">{t}</h3><p className="mt-1 text-sm text-white/75">{d}</p></li>))}</ol>
+      <figure className="mx-auto mt-10 max-w-4xl"><Image src="/process.webp" alt="How we clean your water tank: drain the tank, remove sludge, scrub surfaces, pressure wash, disinfect, rinse and inspect" width={1536} height={1024} sizes="(min-width:1024px) 896px, 100vw" className="w-full rounded-2xl ring-1 ring-white/20" /></figure></div></section>
 
     <section id="areas" className="px-4 py-20"><div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold md:text-4xl">Water tank cleaning across Karachi</h2>
