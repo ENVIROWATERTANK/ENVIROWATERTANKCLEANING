@@ -12,7 +12,7 @@ export const SITE = {
 };
 export const waLink = (text: string) => `${SITE.wa}?text=${encodeURIComponent(text)}`;
 export const SERVICES = [
-  { id: "underground", icon: ArrowDownToLine, title: "Underground Water Tank Cleaning", seo: "Underground Water Tank Cleaning Karachi",
+  { id: "underground", image: "/underground.webp", icon: ArrowDownToLine, title: "Underground Water Tank Cleaning", seo: "Underground Water Tank Cleaning Karachi",
     text: "Sludge, silt and sediment settle fast in underground tanks. We drain, remove deposits, scrub walls and floor, rinse and disinfect, following confined-space safety practice." },
   { id: "overhead", icon: ArrowUpFromLine, title: "Overhead Water Tank Cleaning", seo: "Overhead Water Tank Cleaning Karachi",
     text: "Rooftop tanks collect dust, algae and debris. We clean the interior, check lids and fittings, and disinfect so the water you store stays fresh." },

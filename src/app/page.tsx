@@ -1,7 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, MessageCircle, CalendarCheck, Check, MapPin, Star } from "lucide-react";
 import { SITE, SERVICES, PROCESS, AREAS, waLink } from "@/lib/site";
-import TankHero from "@/components/TankHero";
 import Faq from "@/components/Faq";
 import ContactForm from "@/components/ContactForm";
 const btn = "inline-flex items-center gap-2 rounded-full px-6 py-3 font-bold transition";
@@ -21,13 +21,13 @@ export default function Home() {
           <a href={waLink("Hello Enviro, I would like to book a water tank cleaning.")} className={`${btn} bg-[#25D366] hover:brightness-95`}><MessageCircle size={18} aria-hidden />WhatsApp</a>
           <Link href="/#contact" className={`${btn} border border-white/40 hover:bg-white/10`}><CalendarCheck size={18} aria-hidden />Book Your Service</Link></div>
         <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/90">{["Underground and overhead tanks","Homes, offices and factories","Chlorine-based disinfection","Serving Karachi"].map(t => <li key={t} className="flex items-center gap-2"><Check size={16} className="text-leaf" aria-hidden />{t}</li>)}</ul></div>
-      <TankHero /></div></section>
+      <Image src="/hero.webp" alt="Enviro water tank cleaning: underground and overhead tanks, before and after (illustrative), WhatsApp 0307 3933551" width={900} height={1600} priority sizes="(min-width:768px) 340px, 80vw" className="mx-auto w-full max-w-[300px] rounded-2xl shadow-2xl ring-1 ring-white/20 md:max-w-[340px]" /></div></section>
 
     <section id="services" className="bg-mist px-4 py-20"><div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold md:text-4xl">Our water tank cleaning services</h2>
       <p className="mt-3 max-w-2xl text-navy/70">Every job uses suitable cleaning equipment and, where applicable, chlorine-based disinfection under proper safety procedures.</p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{SERVICES.map(s => (
-        <article key={s.id} id={s.id} className="rounded-2xl bg-white p-6 shadow-sm"><div className="grid h-12 w-12 place-items-center rounded-xl bg-mint text-leaf"><s.icon aria-hidden /></div>
+        <article key={s.id} id={s.id} className="rounded-2xl bg-white p-6 shadow-sm">{s.image && <figure className="-mx-2 mb-4"><Image src={s.image} alt={`${s.title} in Karachi: technician scrubbing a tank floor`} width={900} height={610} sizes="(min-width:1024px) 280px, 90vw" className="rounded-xl" /><figcaption className="mt-1 text-xs text-navy/50">Illustrative image</figcaption></figure>}<div className="grid h-12 w-12 place-items-center rounded-xl bg-mint text-leaf"><s.icon aria-hidden /></div>
           <h3 className="mt-4 text-xl font-bold">{s.title}</h3><p className="mt-2 text-sm text-navy/75">{s.text}</p>
           <a href={waLink(`Hello Enviro, I need ${s.title}.`)} className="mt-4 inline-block text-sm font-bold text-leaf hover:underline">Book on WhatsApp</a></article>))}</div></div></section>
 
