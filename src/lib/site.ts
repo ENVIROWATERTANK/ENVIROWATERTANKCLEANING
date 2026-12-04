@@ -1,3 +1,4 @@
+import type { LucideIcon } from "lucide-react";
 import { ArrowDownToLine, ArrowUpFromLine, Home, Building2, Factory, HardHat, ShieldCheck, Sparkles } from "lucide-react";
 export const SITE = {
   name: "Enviro Water Tank Cleaning Services Karachi",
@@ -11,7 +12,8 @@ export const SITE = {
   reviews: process.env.NEXT_PUBLIC_GOOGLE_REVIEWS_URL || "",
 };
 export const waLink = (text: string) => `${SITE.wa}?text=${encodeURIComponent(text)}`;
-export const SERVICES = [
+export type Service = { id: string; icon: LucideIcon; title: string; seo: string; text: string; image?: string; imageAlt?: string };
+export const SERVICES: Service[] = [
   { id: "underground", image: "/underground.webp", imageAlt: "Technician pressure washing the ceiling and tiled walls of an underground water tank while a colleague watches from the access hatch", icon: ArrowDownToLine, title: "Underground Water Tank Cleaning", seo: "Underground Water Tank Cleaning Karachi",
     text: "Sludge, silt and sediment settle fast in underground tanks. We drain, remove deposits, scrub walls and floor, rinse and disinfect, following confined-space safety practice." },
   { id: "overhead", image: "/overhead.webp", imageAlt: "Technician pressure washing a blue overhead water tank on a Karachi rooftop", icon: ArrowUpFromLine, title: "Overhead Water Tank Cleaning", seo: "Overhead Water Tank Cleaning Karachi",
