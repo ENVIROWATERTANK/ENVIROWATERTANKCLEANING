@@ -21,7 +21,7 @@ export default function Home() {
           <a href={waLink("Hello Enviro, I would like to book a water tank cleaning.")} className={`${btn} bg-[#25D366] hover:brightness-95`}><MessageCircle size={18} aria-hidden />WhatsApp</a>
           <Link href="/#contact" className={`${btn} border border-white/40 hover:bg-white/10`}><CalendarCheck size={18} aria-hidden />Book Your Service</Link></div>
         <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/90">{["Underground and overhead tanks","Homes, offices and factories","Chlorine-based disinfection","Serving Karachi"].map(t => <li key={t} className="flex items-center gap-2"><Check size={16} className="text-leaf" aria-hidden />{t}</li>)}</ul></div>
-      <Image src="/hero.webp" alt="Water tank cleaning before and after: muddy tank floor and walls, then clean tiled tank (illustrative comparison)" width=1536 height=1024 priority sizes="(min-width:768px) 520px, 100vw" className="w-full rounded-2xl shadow-2xl ring-1 ring-white/20" /></div></section>
+      <Image src="/hero.webp" alt="Water tank cleaning before and after: muddy tank floor and walls, then clean tiled tank (illustrative comparison)" width={1536} height={1024} priority sizes="(min-width:768px) 520px, 100vw" className="w-full rounded-2xl shadow-2xl ring-1 ring-white/20" /></div></section>
 
     <section id="services" className="bg-mist px-4 py-20"><div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold md:text-4xl">Our water tank cleaning services</h2>
