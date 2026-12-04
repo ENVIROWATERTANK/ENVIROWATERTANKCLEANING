@@ -13,7 +13,7 @@ const schema = [{
 export default function Home() {
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-    <section className="bg-navy text-white"><div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-[1.3fr_1fr] md:py-24">
+    <section className="bg-navy text-white"><div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-[1fr_1fr] md:py-24">
       <div><h1 className="text-4xl font-extrabold leading-tight md:text-6xl">Professional Water Tank Cleaning Services in Karachi</h1>
         <p className="mt-5 max-w-xl text-lg text-white/80">Reliable, hygienic tank cleaning for homes, businesses and industry. Trained technicians, modern equipment and chlorine-based disinfection.</p>
         <div className="mt-8 flex flex-wrap gap-3">
@@ -21,7 +21,7 @@ export default function Home() {
           <a href={waLink("Hello Enviro, I would like to book a water tank cleaning.")} className={`${btn} bg-[#25D366] hover:brightness-95`}><MessageCircle size={18} aria-hidden />WhatsApp</a>
           <Link href="/#contact" className={`${btn} border border-white/40 hover:bg-white/10`}><CalendarCheck size={18} aria-hidden />Book Your Service</Link></div>
         <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/90">{["Underground and overhead tanks","Homes, offices and factories","Chlorine-based disinfection","Serving Karachi"].map(t => <li key={t} className="flex items-center gap-2"><Check size={16} className="text-leaf" aria-hidden />{t}</li>)}</ul></div>
-      <Image src="/hero.webp" alt="Enviro water tank cleaning: underground and overhead tanks, before and after (illustrative), WhatsApp 0307 3933551" width={900} height={1600} priority sizes="(min-width:768px) 340px, 80vw" className="mx-auto w-full max-w-[300px] rounded-2xl shadow-2xl ring-1 ring-white/20 md:max-w-[340px]" /></div></section>
+      <Image src="/hero.webp" alt="Water tank cleaning before and after: muddy tank floor and walls, then clean tiled tank (illustrative comparison)" width=1536 height=1024 priority sizes="(min-width:768px) 520px, 100vw" className="w-full rounded-2xl shadow-2xl ring-1 ring-white/20" /></div></section>
 
     <section id="services" className="bg-mist px-4 py-20"><div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold md:text-4xl">Our water tank cleaning services</h2>
