@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Water Tank Cleaning Services Karachi | Enviro",
   description: "Professional water tank cleaning in Karachi: underground, overhead, residential, commercial and industrial tanks, with chlorine-based disinfection. Call or WhatsApp 03073933551.",
   alternates: { canonical: "/" },
-  verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION },
+  verification: { google: "uQmo36se0OiPXDZMnCcxomE7yWXsWXxeCbYMWC3BslU" },
   openGraph: { title: "Water Tank Cleaning Services Karachi | Enviro", description: "Hygienic, professional tank cleaning across Karachi.", url: SITE.url, siteName: SITE.name, locale: "en_PK", type: "website" },
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
